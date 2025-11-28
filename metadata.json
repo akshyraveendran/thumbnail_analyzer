@@ -1,0 +1,5 @@
+{
+  "name": "Thumbnail Analyzer",
+  "description": "A rule-based tool to analyze YouTube thumbnails for readability, contrast, and brightness.",
+  "requestFramePermissions": []
+}
